@@ -1,0 +1,8 @@
+{
+  "name": "roblox-chatgpt-proxy",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
